@@ -1,3 +1,3 @@
 Welcome to the ehci wiki!
 
-6dofhead.md
+[[6dofhead.md]]
